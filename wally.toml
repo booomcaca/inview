@@ -1,0 +1,10 @@
+[package]
+name = "booomcaca/inview"
+description = "Only run client code for things the player can see"
+version = "0.1.0"
+license = "MIT"
+authors = ["BENNY"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["src", "src/**", "default.project.json", "wally.toml", "LICENSE", "README.md"]
+exclude = ["**"]
